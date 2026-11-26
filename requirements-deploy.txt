@@ -1,0 +1,4 @@
+# Inférence seule, sans PyTorch : ce qui partirait sur la cible embarquée
+numpy>=1.26
+onnxruntime>=1.18
+opencv-python-headless>=4.9

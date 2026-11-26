@@ -1,0 +1,22 @@
+[project]
+name = "yolo11-visdrone"
+version = "1.0.0"
+description = "Détection d'objets vus de drone : YOLO11 fine-tuné sur VisDrone2019-DET, exporté en ONNX"
+readme = "README.md"
+license = { text = "AGPL-3.0-only" }
+requires-python = ">=3.10"
+
+[tool.ruff]
+line-length = 135
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E702", "E741", "B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["scripts"]
+
+[tool.ruff.lint.isort]
+known-first-party = ["onnx_detector", "prepare_data"]

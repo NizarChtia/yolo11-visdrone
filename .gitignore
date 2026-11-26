@@ -1,0 +1,15 @@
+# Données et sorties brutes (régénérables)
+data/
+runs/
+resultats/
+sorties/
+*.cache
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+# Système
+.DS_Store
+.ipynb_checkpoints/

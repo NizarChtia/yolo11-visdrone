@@ -1,0 +1,10 @@
+# Entraînement, évaluation et export (GPU conseillé : Google Colab T4)
+ultralytics==8.4.215
+pycocotools>=2.0.8
+pandas>=2.0
+matplotlib>=3.8
+pyyaml>=6.0
+pillow>=10.0
+onnx>=1.16
+onnxslim>=0.1.40
+-r requirements-deploy.txt

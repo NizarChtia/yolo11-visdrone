@@ -1,0 +1,4 @@
+modele,entree_px,taille_Mo,ms_moyenne,ms_mediane,ms_p95,images_par_s,machine
+n640_base,640,10.7,77.9,73.2,103.9,12.8,"x86_64, 2 threads"
+s640,640,37.9,216.2,212.8,252.5,4.6,"x86_64, 2 threads"
+n960,960,10.9,182.6,177.2,203.7,5.5,"x86_64, 2 threads"
