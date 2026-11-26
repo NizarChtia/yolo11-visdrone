@@ -171,4 +171,4 @@ tests/                tests unitaires (conversion des données, pré et post-tra
 - Démo : [ONNX Runtime Web](https://onnxruntime.ai/).
 
 Les poids étant dérivés d'Ultralytics YOLO11, ce dépôt est distribué sous licence **AGPL-3.0** (voir
-[LICENSE](LICENSE)). Projet étudiant, module « Apprentissage automatique et fouille de données ».
+[LICENSE](LICENSE)).
